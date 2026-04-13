@@ -1,0 +1,47 @@
+Visitante falou: "c:\Users\shopp\3D Objects\Projetos\DiegoArea19\.venv\Scripts\python.exe" "c:/Users/shopp/3D Objects/Projetos/DiegoArea19/main.py"
+Visitante falou: bom dia
+Visitante: bom dia, gostaria de ir para o toronto, na sala 272
+ERRO JSON: Expecting value: line 1 column 1 (char 0)
+[2026-04-11 12:12:37] VISITANTE: paris sala 251
+[2026-04-11 12:13:28] VISITANTE: claudio ferraz de souza ibarrola, cpf 54427408885
+[2026-04-11 12:13:41] DADOS COMPLETOS: {'torre': 'Paris', 'sala': '251', 'nome': 'Claudio Ferraz de Souza Ibarrola', 'rg': '54427408885'}
+[2026-04-11 12:13:41] RAMAL ACIONADO: Sala 251 | Torre Paris
+[2026-04-11 12:13:41] ACESSO NEGADO: Claudio Ferraz de Souza Ibarrola | Ramal acionado
+[2026-04-11 12:17:37] VISITANTE: sou da administracao e quero ir para milao sala 221
+[2026-04-11 12:18:11] VISITANTE: claudio ferraz, cpf 54444523535, toronto
+[2026-04-11 12:18:25] DADOS COMPLETOS: {'sala': '221', 'nome': 'Claudio Ferraz', 'rg': '54444523535', 'torre': 'Toronto'}
+[2026-04-11 12:18:25] CADASTRO CRIADO: Claudio Ferraz | RG 54444523535 | Sala 221 | Torre Toronto
+[2026-04-11 12:18:25] ACESSO LIBERADO: Claudio Ferraz
+[2026-04-11 12:22:23] VISITANTE: toronto
+[2026-04-11 12:23:07] VISITANTE: claudio ferraz
+[2026-04-11 12:23:26] VISITANTE: 200
+[2026-04-11 12:23:36] DADOS COMPLETOS: {'torre': 'Toronto', 'nome': 'Claudio Ferraz', 'sala': '200'}
+[2026-04-11 12:23:36] RAMAL ACIONADO: Sala 200 | Torre Toronto
+[2026-04-11 12:24:20] VISITANTE: toronto
+[2026-04-11 12:24:45] VISITANTE: claudio ferraz, 5434232324
+[2026-04-11 12:24:56] DADOS COMPLETOS: {'torre': 'Toronto', 'nome': 'Claudio Ferraz', 'rg': '5434232324'}
+[2026-04-11 12:24:56] RAMAL ACIONADO: Sala None | Torre Toronto
+[2026-04-11 12:25:58] VISITANTE: toronto
+[2026-04-11 12:26:28] VISITANTE: claudio ferraz,  499204820
+[2026-04-11 12:26:40] DADOS COMPLETOS: {'torre': 'Toronto', 'nome': 'Claudio Ferraz', 'rg': '499204820'}
+[2026-04-11 12:26:40] RAMAL ACIONADO: Sala None | Torre Toronto
+[2026-04-11 12:26:48] ACESSO NEGADO (morador recusou): Claudio Ferraz | Sala None | Torre Toronto
+[2026-04-11 12:26:59] VISITANTE: paris
+[2026-04-11 12:27:28] VISITANTE: claudio ferraz, 4282092, sala 200
+[2026-04-11 12:27:40] DADOS COMPLETOS: {'torre': 'Paris', 'nome': 'Claudio Ferraz', 'rg': '4282092', 'sala': '200'}
+[2026-04-11 12:27:40] RAMAL ACIONADO: Sala 200 | Torre Paris
+[2026-04-11 12:27:43] CADASTRO CRIADO | Claudio Ferraz | RG 4282092 | Sala 200 | Torre Paris | Grupo: Visitantes | Validade: 11/04/2026 a 12/04/2026 | Motivo: Autorizado por morador via ramal — 11/04/2026 12:27
+[2026-04-11 12:27:43] ACESSO LIBERADO (autorizado por morador): Claudio Ferraz | Sala 200 | Torre Paris
+[2026-04-11 22:45:37] VISITANTE: chicago
+[2026-04-11 22:46:45] VISITANTE: Luis Felipe Rocha de Oliveira, 53.222.548-x, 221
+[2026-04-12 23:58:05] VISITANTE: eu estou indo para Paris
+[2026-04-12 23:59:00] VISITANTE: meu nome é Cláudio Ferraz de Souza meu CPF é 544274 e o número da sala é 200
+[2026-04-12 23:59:24] DADOS COMPLETOS: {'nome': 'Cláudio Ferraz de Souza', 'rg': 'null', 'torre': 'Paris', 'sala': '200'}
+[2026-04-12 23:59:24] RAMAL ACIONADO: Sala 200 | Torre Paris
+[2026-04-12 23:59:30] CADASTRO CRIADO | Cláudio Ferraz de Souza | RG null | Sala 200 | Torre Paris | Grupo: Visitantes | Validade: 12/04/2026 a 13/04/2026 | Motivo: Autorizado por morador via ramal — 12/04/2026 23:59
+[2026-04-12 23:59:30] ACESSO LIBERADO (autorizado por morador): Cláudio Ferraz de Souza | Sala 200 | Torre Paris
+[2026-04-13 00:12:17] VISITANTE: Paris
+[2026-04-13 00:12:55] VISITANTE: meu CPF é 544274
+[2026-04-13 00:13:21] VISITANTE: Cláudio Ferraz e o nome da o número da sala é
+[2026-04-13 00:13:42] DADOS COMPLETOS: {'torre': 'Paris', 'rg': '544274', 'nome': 'Cláudio Ferraz'}
+[2026-04-13 00:13:46] RAMAL ACIONADO: Sala None | Torre Paris

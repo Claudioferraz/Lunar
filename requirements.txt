@@ -1,0 +1,12 @@
+# Integração com o motor da IA (Gemma/Llama)
+ollama
+# Para chamadas de API (Integração eCondos)
+requests
+# Para processamento de dados e JSON
+pydantic
+# Utilitários de sistema e logs
+python-dotenv
+# Voz — Text-to-Speech
+pyttsx3
+# Voz — Speech-to-Text (reconhecimento de fala)
+SpeechRecognition
