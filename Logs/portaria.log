@@ -1,0 +1,146 @@
+Visitante falou: "c:\Users\shopp\3D Objects\Projetos\DiegoArea19\.venv\Scripts\python.exe" "c:/Users/shopp/3D Objects/Projetos/DiegoArea19/main.py"
+Visitante falou: bom dia
+Visitante: bom dia, gostaria de ir para o toronto, na sala 272
+ERRO JSON: Expecting value: line 1 column 1 (char 0)
+[2026-04-11 12:12:37] VISITANTE: paris sala 251
+[2026-04-11 12:13:28] VISITANTE: claudio ferraz de souza ibarrola, cpf 54427408885
+[2026-04-11 12:13:41] DADOS COMPLETOS: {'torre': 'Paris', 'sala': '251', 'nome': 'Claudio Ferraz de Souza Ibarrola', 'rg': '54427408885'}
+[2026-04-11 12:13:41] RAMAL ACIONADO: Sala 251 | Torre Paris
+[2026-04-11 12:13:41] ACESSO NEGADO: Claudio Ferraz de Souza Ibarrola | Ramal acionado
+[2026-04-11 12:17:37] VISITANTE: sou da administracao e quero ir para milao sala 221
+[2026-04-11 12:18:11] VISITANTE: claudio ferraz, cpf 54444523535, toronto
+[2026-04-11 12:18:25] DADOS COMPLETOS: {'sala': '221', 'nome': 'Claudio Ferraz', 'rg': '54444523535', 'torre': 'Toronto'}
+[2026-04-11 12:18:25] CADASTRO CRIADO: Claudio Ferraz | RG 54444523535 | Sala 221 | Torre Toronto
+[2026-04-11 12:18:25] ACESSO LIBERADO: Claudio Ferraz
+[2026-04-11 12:22:23] VISITANTE: toronto
+[2026-04-11 12:23:07] VISITANTE: claudio ferraz
+[2026-04-11 12:23:26] VISITANTE: 200
+[2026-04-11 12:23:36] DADOS COMPLETOS: {'torre': 'Toronto', 'nome': 'Claudio Ferraz', 'sala': '200'}
+[2026-04-11 12:23:36] RAMAL ACIONADO: Sala 200 | Torre Toronto
+[2026-04-11 12:24:20] VISITANTE: toronto
+[2026-04-11 12:24:45] VISITANTE: claudio ferraz, 5434232324
+[2026-04-11 12:24:56] DADOS COMPLETOS: {'torre': 'Toronto', 'nome': 'Claudio Ferraz', 'rg': '5434232324'}
+[2026-04-11 12:24:56] RAMAL ACIONADO: Sala None | Torre Toronto
+[2026-04-11 12:25:58] VISITANTE: toronto
+[2026-04-11 12:26:28] VISITANTE: claudio ferraz,  499204820
+[2026-04-11 12:26:40] DADOS COMPLETOS: {'torre': 'Toronto', 'nome': 'Claudio Ferraz', 'rg': '499204820'}
+[2026-04-11 12:26:40] RAMAL ACIONADO: Sala None | Torre Toronto
+[2026-04-11 12:26:48] ACESSO NEGADO (morador recusou): Claudio Ferraz | Sala None | Torre Toronto
+[2026-04-11 12:26:59] VISITANTE: paris
+[2026-04-11 12:27:28] VISITANTE: claudio ferraz, 4282092, sala 200
+[2026-04-11 12:27:40] DADOS COMPLETOS: {'torre': 'Paris', 'nome': 'Claudio Ferraz', 'rg': '4282092', 'sala': '200'}
+[2026-04-11 12:27:40] RAMAL ACIONADO: Sala 200 | Torre Paris
+[2026-04-11 12:27:43] CADASTRO CRIADO | Claudio Ferraz | RG 4282092 | Sala 200 | Torre Paris | Grupo: Visitantes | Validade: 11/04/2026 a 12/04/2026 | Motivo: Autorizado por morador via ramal — 11/04/2026 12:27
+[2026-04-11 12:27:43] ACESSO LIBERADO (autorizado por morador): Claudio Ferraz | Sala 200 | Torre Paris
+[2026-04-11 22:45:37] VISITANTE: chicago
+[2026-04-11 22:46:45] VISITANTE: Luis Felipe Rocha de Oliveira, 53.222.548-x, 221
+[2026-04-12 23:58:05] VISITANTE: eu estou indo para Paris
+[2026-04-12 23:59:00] VISITANTE: meu nome é Cláudio Ferraz de Souza meu CPF é 544274 e o número da sala é 200
+[2026-04-12 23:59:24] DADOS COMPLETOS: {'nome': 'Cláudio Ferraz de Souza', 'rg': 'null', 'torre': 'Paris', 'sala': '200'}
+[2026-04-12 23:59:24] RAMAL ACIONADO: Sala 200 | Torre Paris
+[2026-04-12 23:59:30] CADASTRO CRIADO | Cláudio Ferraz de Souza | RG null | Sala 200 | Torre Paris | Grupo: Visitantes | Validade: 12/04/2026 a 13/04/2026 | Motivo: Autorizado por morador via ramal — 12/04/2026 23:59
+[2026-04-12 23:59:30] ACESSO LIBERADO (autorizado por morador): Cláudio Ferraz de Souza | Sala 200 | Torre Paris
+[2026-04-13 00:12:17] VISITANTE: Paris
+[2026-04-13 00:12:55] VISITANTE: meu CPF é 544274
+[2026-04-13 00:13:21] VISITANTE: Cláudio Ferraz e o nome da o número da sala é
+[2026-04-13 00:13:42] DADOS COMPLETOS: {'torre': 'Paris', 'rg': '544274', 'nome': 'Cláudio Ferraz'}
+[2026-04-13 00:13:46] RAMAL ACIONADO: Sala None | Torre Paris
+[2026-04-13 23:06:47] VISITANTE: eu estou indo para
+[2026-04-13 23:07:38] VISITANTE: meu nome é Cláudio Ferraz meu CPF é 544274 e a sala tô indo 205 do Paris
+[2026-04-13 23:07:57] DADOS COMPLETOS: {'nome': 'Cláudio Ferraz', 'rg': '544274', 'torre': 'Paris', 'sala': '205'}
+[2026-04-13 23:08:01] RAMAL ACIONADO: Sala 205 | Torre Paris
+[2026-04-13 23:08:12] ACESSO NEGADO: Cláudio Ferraz | Sala 205 | Torre Paris
+[2026-04-14 10:26:57] VISITANTE: Nova York
+[2026-04-14 10:27:25] VISITANTE: Cláudio Ferraz CPF 25
+[2026-04-14 10:27:48] VISITANTE: 200 no CPF e a sala
+[2026-04-14 10:28:11] VISITANTE: 255 7423
+[2026-04-14 10:28:24] DADOS COMPLETOS: {'torre': 'Nova York', 'nome': 'Cláudio Ferraz', 'sala': 'null', 'rg': 'null'}
+[2026-04-14 10:28:28] RAMAL ACIONADO: Sala null | Torre Nova York
+[2026-04-14 10:28:42] ACESSO NEGADO: Cláudio Ferraz | Sala null | Torre Nova York
+[2026-04-14 10:56:27] VISITANTE: estou indo para
+[2026-04-14 10:56:51] VISITANTE: torre Paris meu nome
+[2026-04-14 10:57:10] VISITANTE: 274321
+[2026-04-14 10:57:24] DADOS COMPLETOS: {'nome': 'null', 'torre': 'Paris', 'rg': '274321'}
+[2026-04-14 10:57:27] RAMAL ACIONADO: Sala None | Torre Paris
+[2026-04-14 10:57:40] ACESSO NEGADO: null | Sala None | Torre Paris
+[2026-04-14 11:51:45] VISITANTE: estou indo para
+[2026-04-14 11:59:47] VISITANTE: Londres
+[2026-04-14 12:00:20] VISITANTE: Cláudio Ferraz
+[2026-04-14 12:00:40] VISITANTE: 207
+[2026-04-14 12:00:59] DADOS COMPLETOS: {'torre': 'Londres', 'nome': 'Cláudio Ferraz', 'sala': '207'}
+[2026-04-14 12:01:02] RAMAL ACIONADO: Sala 207 | Torre Londres
+[2026-04-14 12:01:11] ACESSO NEGADO: Cláudio Ferraz | Sala 207 | Torre Londres
+[2026-04-14 12:09:06] VISITANTE: Chicago Chicago
+[2026-04-14 12:09:44] VISITANTE: Cláudio Ferraz
+[2026-04-14 12:09:51] DADOS COMPLETOS: {'torre': 'Chicago', 'nome': 'Cláudio Ferraz'}
+[2026-04-14 12:09:55] RAMAL ACIONADO: Sala None | Torre Chicago
+[2026-04-14 12:10:08] ACESSO NEGADO: Cláudio Ferraz | Sala None | Torre Chicago
+[2026-04-14 12:52:39] VISITANTE: você cadastrou
+[2026-04-14 12:53:15] VISITANTE: A torre é Sidney e o nome é Cláudio ferra
+[2026-04-14 12:53:34] DADOS COMPLETOS: {'nome': 'Cláudio Ferra', 'torre': 'Sidney'}
+[2026-04-14 12:53:38] RAMAL ACIONADO: Sala None | Torre Sidney
+[2026-04-14 14:15:24] VISITANTE: par
+[2026-04-14 14:15:54] VISITANTE: Cláudio Ferraz torre Paris sala 200
+[2026-04-14 14:16:21] ERRO JSON: {"nome": "Cláudio Ferraz", "torre": "Paris", "sala": "200", "status": "completo", "mensagem": ""}
+```json
+{"nome": "Cláu
+[2026-04-14 14:17:07] VISITANTE: Paris
+[2026-04-14 14:17:22] VISITANTE: Cláudio ferra
+[2026-04-14 14:17:40] DADOS COMPLETOS: {'torre': 'Paris', 'nome': 'Cláudio Ferra'}
+[2026-04-14 14:17:44] RAMAL ACIONADO: Sala None | Torre Paris
+[2026-04-14 14:20:13] ACESSO NEGADO: Cláudio Ferra | Sala None | Torre Paris
+[2026-04-14 20:17:19] VISITANTE: paris
+[2026-04-14 20:17:52] VISITANTE: Bruna Martucci Moraes sala 4
+[2026-04-14 20:17:58] DADOS COMPLETOS: {'torre': 'Paris', 'nome': 'Bruna Martucci Moraes', 'sala': '4'}
+[2026-04-14 20:18:02] RAMAL ACIONADO: Sala 4 | Torre Paris
+[2026-04-14 20:19:21] CADASTRO CRIADO | Bruna Martucci Moraes | CPF N/D | Sala 4 | Torre Paris | Grupo: Visitantes | Validade: 14/04/2026 a 15/04/2026 | Motivo: Autorizado por morador — 14/04/2026 20:19
+[2026-04-14 20:19:28] ACESSO LIBERADO (autorizado): Bruna Martucci Moraes | Sala 4 | Torre Paris
+[2026-04-14 20:19:46] VISITANTE: Chicago
+[2026-04-14 20:20:02] VISITANTE: 4567
+[2026-04-14 20:20:17] DADOS COMPLETOS: {'torre': 'Chicago', 'sala': '4567'}
+[2026-04-14 20:20:21] RAMAL ACIONADO: Sala 4567 | Torre Chicago
+[2026-04-14 20:22:55] VISITANTE: chiqueiro
+[2026-04-14 20:23:09] VISITANTE: Silva
+[2026-04-14 20:23:22] DADOS COMPLETOS: {'nome': 'Silva', 'torre': 'Chicago'}
+[2026-04-14 20:23:26] RAMAL ACIONADO: Sala None | Torre Chicago
+[2026-04-14 20:23:42] ACESSO NEGADO: Silva | Sala None | Torre Chicago
+[2026-04-14 20:24:10] VISITANTE: Paris
+[2026-04-14 20:24:32] VISITANTE: Lorde
+[2026-04-14 20:24:48] DADOS COMPLETOS: {'torre': 'Paris', 'nome': 'Lorde'}
+[2026-04-14 20:24:51] RAMAL ACIONADO: Sala None | Torre Paris
+[2026-04-14 20:25:54] VISITANTE: Paris
+[2026-04-14 20:26:09] VISITANTE: Lord Michael Jack
+[2026-04-14 20:26:25] DADOS COMPLETOS: {'torre': 'Paris', 'nome': 'Lord Michael Jack'}
+[2026-04-14 20:26:29] RAMAL ACIONADO: Sala None | Torre Paris
+[2026-04-14 20:26:51] ACESSO NEGADO: Lord Michael Jack | Sala None | Torre Paris
+[2026-04-14 20:27:09] VISITANTE: inventar um boiola
+[2026-04-14 20:27:24] VISITANTE: que porra
+[2026-04-14 20:27:43] DADOS COMPLETOS: {}
+[2026-04-14 20:27:47] RAMAL ACIONADO: Sala None | Torre None
+[2026-04-14 20:28:37] VISITANTE: Polônia
+[2026-04-14 20:28:57] VISITANTE: Hitler Júnior twenty
+[2026-04-14 20:29:14] DADOS COMPLETOS: {'nome': 'Hitler Júnior', 'torre': 'Tokyo', 'sala': 'twenty'}
+[2026-04-14 20:29:17] RAMAL ACIONADO: Sala twenty | Torre Tokyo
+[2026-04-14 20:29:31] CADASTRO CRIADO | Hitler Júnior | CPF N/D | Sala twenty | Torre Tokyo | Grupo: Visitantes | Validade: 14/04/2026 a 15/04/2026 | Motivo: Autorizado por morador — 14/04/2026 20:29
+[2026-04-14 20:29:38] ACESSO LIBERADO (autorizado): Hitler Júnior | Sala twenty | Torre Tokyo
+[2026-04-14 20:29:57] VISITANTE: Mamma Mia Tokyo
+[2026-04-14 20:30:22] VISITANTE: como livrar-se da polícia 257
+[2026-04-14 20:30:48] VISITANTE: eu estou no Nova York meu nome é ado
+[2026-04-14 20:31:02] DADOS COMPLETOS: {'nome': 'ado', 'torre': 'Nova York', 'sala': '257'}
+[2026-04-14 20:31:05] RAMAL ACIONADO: Sala 257 | Torre Nova York
+[2026-04-14 20:31:08] CADASTRO CRIADO | ado | CPF N/D | Sala 257 | Torre Nova York | Grupo: Visitantes | Validade: 14/04/2026 a 15/04/2026 | Motivo: Autorizado por morador — 14/04/2026 20:31
+[2026-04-14 20:31:14] ACESSO LIBERADO (autorizado): ado | Sala 257 | Torre Nova York
+[2026-04-14 20:31:30] VISITANTE: Nova York
+[2026-04-14 20:31:47] VISITANTE: help i need help please
+[2026-04-14 20:32:26] ERRO JSON: Hello! I'm here to help. Please provide the following information:
+
+1. **Nome Completo:** 
+2. **Torre (escolha da lista 
+[2026-04-14 20:32:33] VISITANTE: Michael Jackson nova
+[2026-04-14 20:32:55] ERRO JSON: {"nome": "Michael Jackson", "torre": "Nova York", "sala": null, "status": "completo", "mensagem": "Olá, Sr. Jackson.  Se
+[2026-04-14 20:33:07] VISITANTE: Twenty Four ple
+[2026-04-14 20:33:30] ERRO JSON: {"nome": "Michael Jackson", "torre": "Nova York", "sala": "Twenty Four", "status": "completo", "mensagem": "Olá, Sr. Jac
+[2026-04-14 20:33:42] VISITANTE: Ok please
+[2026-04-14 20:33:59] VISITANTE: Michael Jackson nova Yo
+[2026-04-14 20:34:18] VISITANTE: aulas me
+[2026-04-14 20:34:46] VISITANTE: Eu preciso estudar aula de inglês para Dia 24/02

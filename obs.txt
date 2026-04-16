@@ -1,0 +1,118 @@
+🤖 Totem de Portaria Inteligente - Praça Capital
+Este projeto é um sistema de autoatendimento para as torres do complexo Praça Capital (São Paulo, Nova York, Paris, Toronto, etc.). Ele utiliza Inteligência Artificial local para triagem de visitantes e integração com o sistema eCondos.
+
+🛠️ Requisitos de Hardware
+Como o projeto visa rodar em máquinas modestas, recomendamos:
+
+RAM: Mínimo 8GB (4GB funcionam com modelos de 1B parâmetros).
+
+Armazenamento: 5GB de espaço livre para os modelos de IA.
+
+Processador: Qualquer CPU moderna (Intel i3/Ryzen 3 ou superior).
+
+🚀 Configuração do Ambiente (Passo a Passo)
+1. Instalação do Motor de IA (Ollama)
+O projeto utiliza o Ollama como servidor local de modelos.
+
+Baixe e instale através do site oficial: ollama.com.
+
+Após instalar, abra o terminal e baixe o modelo que usamos no código:
+
+Bash
+ollama pull gemma2:2b
+2. Configuração do Código (VS Code)
+Abra a pasta DiegoArea19 no Visual Studio Code.
+
+Crie um Ambiente Virtual para manter o projeto limpo:
+
+PowerShell
+python -m venv .venv
+Ative o ambiente virtual:
+
+Windows: .\.venv\Scripts\Activate.ps1
+
+Mac/Linux: source .venv/bin/activate
+
+Instale as dependências necessárias:
+
+Bash
+pip install -r requirements.txt
+📁 Estrutura do Projeto
+main.py: Arquivo principal com o loop de atendimento e lógica de decisão.
+
+logs/: Pasta onde são registrados todos os eventos da portaria (ignorada pelo Git).
+
+.venv/: Ambiente virtual com as bibliotecas (ignorado pelo Git).
+
+requirements.txt: Lista de dependências (Ollama, Requests, etc.).
+
+⚙️ Como Funciona a IA
+A IA não "toma decisões" sozinhas sobre o portão. Ela atua como um extrator de dados:
+
+O visitante fala.
+
+O código envia a fala para o Gemma 2 2B via Ollama.
+
+A IA converte a fala em um objeto JSON.
+
+O Python lê esse JSON e decide:
+
+Status Coletando: IA continua perguntando dados faltantes.
+
+Status Completo: O sistema verifica o eCondos ou liga no Ramal.
+
+📝 Notas para o Time de Desenvolvimento
+Fluxo de Integração eCondos
+Atualmente, a função verificar_econdos() em main.py é uma simulação. Para produção, devemos:
+
+Implementar a chamada de API usando a biblioteca requests.
+
+Utilizar as variáveis de ambiente para o Token da API.
+
+Logs
+Os logs são gerados automaticamente em logs/portaria.log. Certifique-se de verificar este arquivo caso o processamento JSON apresente erros.
+
+Git Hygiene
+IMPORTANTE: Nunca suba arquivos binários de modelos (.gguf) ou a pasta .venv para o repositório. Utilize o arquivo .gitignore fornecido.
+
+🏃 Como rodar
+Com o Ollama aberto em segundo plano, execute:
+
+Bash
+python main.py
+
+
+
+https://ollama.com/download
+
+
+# como montar o readme e documentacaoes ficam aqui
+
+# Nome do Projeto
+
+Uma breve descrição do que o projeto faz e seu propósito
+ -## Índice
+-[Descrição](#descrição)
+-[Funcionalidades](#funcionalidades)
+-[Como Usar](#como-usar)
+-[Tecnologias Utilizadas](#tecnologias-utilizadas)
+-[Contribuidores](#contribuidores)
+-[Licença](#licença)
+
+-## Descrição
+Explique o objetivo do projeto, problemas que resolve ou funcionalidades principais
+
+-## Funcionalidades
+-- Funcionalidade 1: Descrição
+-- Funcionalidade 2: Descrição
+
+-## Como Usar
+-1. Clone o repositório:
+```bash
+git clone https://github.com/usuario/projeto.git
+
+
+
+
+
+
